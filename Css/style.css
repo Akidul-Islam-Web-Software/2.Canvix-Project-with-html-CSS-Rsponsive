@@ -1,0 +1,617 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+/* <---------------common css part start--------- */
+
+* {
+   margin: 0;
+   padding: 0;
+   outline: 0;
+   box-sizing: border-box;
+}
+
+ul, ol, a {
+   list-style: none ;
+}
+
+a {
+   text-decoration: none;
+   display: inline-block;
+}
+
+img {
+   width: 100%;
+   max-width: 100%;
+   vertical-align: middle;
+}
+
+
+:root {
+   --DM: "DM Sans", sans-serif;
+   --text-color: #FBFBFB;
+   --oc: #0C0C0C;
+   --CC: #64CCC5;
+   --roboto: "Roboto Serif", serif;
+   --FF: #FFFFFF;
+}
+
+.common_head h2 {
+   width: 695px;
+   font-size: 64px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: #000;
+   text-align: center;
+   margin: 0 auto;
+   margin-top: 24px;
+
+
+
+}
+
+.common_head h3 {
+   font-size: 30px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: #64CCC5;
+   text-align: center;
+
+}
+
+
+/* <---------------common css part end--------- */
+
+/* <---------------navber part start--------- */
+.manu_logo {
+   width: 100%;
+   margin-top: 28px;
+   position: absolute;
+   top: 0;
+   left: 0;
+   z-index: 100;
+}
+
+.manu_logo ul li a {
+   font-size: 20px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--text-color) !important;
+}
+
+.Navber_button {
+   padding: 12px 15px;
+   background-color: var(--text-color);
+   border-radius: 23px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--oc);
+}
+
+.manu_logo ul {
+   gap: 35px;
+}
+
+.manu_logo ul li a {
+   position: relative;
+   padding: 0 !important;
+}
+
+.manu_logo ul li a::after {
+   content: '';
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   width: 0%;
+   height: 2px;
+   background-color: var(--text-color);
+   transition: all linear .4s;
+
+
+}
+
+.manu_logo ul li a:hover::after {
+   width: 100%;
+}
+
+/* <---------------navber part end--------- */
+
+/* <---------------Banner part start-------- */
+#banner {
+   background: url('../Images/banner_bg.png');
+   position: relative;
+   padding-top: 249px;
+   padding-bottom: 127px;
+}
+
+.banner_part {
+   position: absolute;
+   top: 100px;
+}
+
+.Banner_text h1 {
+   width: 608px;
+   font-size: 64px;
+   font-weight: 600;
+   color: var(--text-color);
+   font-family: var(--roboto)
+}
+
+.Banner_text h1 span {
+   color: #64CCC5;
+}
+
+.Banner_text p {
+   width: 557px;
+   font-size: 18px;
+   font-weight: 400;
+   margin-top: 24px;
+   margin-bottom: 32px;
+   letter-spacing: 3px;
+   color: var(--text-color);
+   font-family: var(--DM)
+}
+
+.Banner_text a {
+   padding: 10px 20px 10px 10px;
+   background: #FFFFFF;
+   border-radius: 23px;
+   font-size: 20px;
+   font-weight: 400;
+   color: var(--oc);
+   font-family: var(--DM);
+}
+
+.Banner_text .brandedP {
+   font-weight: 600;
+   font-size: 20px;
+   font-family: var(--roboto);
+   color: #64CCC5;
+   margin-top: 170px;
+}
+
+.brand_row {
+   display: flex;
+}
+
+.Banner_main {
+   position: absolute;
+   top: 112px;
+   right: 0;
+}
+
+/* <---------------Banner part end--------- */
+
+/* <---------------Service part start--------- */
+#Services {
+   margin-top: 86px;
+}
+
+.single_svcid {
+   width: 422px;
+   padding: 45px;
+   border-radius: 20px;
+   background: #F4F4F4;
+   transition: all linear .4s;
+}
+
+.Main_content {
+   display: flex;
+   gap: 66px;
+   margin-top: 98px;
+}
+
+.single_svcid .svcicon {
+   width: 80px;
+   height: 80px;
+   background: var(--oc);
+   border-radius: 50%;
+   color: var(--text-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 33px;
+   transition: all linear .4s;
+
+}
+
+.single_svcid h2 {
+   font-size: 25px;
+   font-weight: 500;
+   font-family: var(--roboto);
+   color: #0C0C0C;
+   padding-top: 62px;
+   transition: all linear .4s;
+}
+
+.single_svcid p {
+   width: 312px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--oc);
+   letter-spacing: 1px;
+   padding-top: 15px;
+   transition: all linear .4s;
+}
+
+.single_svcid:hover {
+   background-color: var(--oc);
+}
+
+.single_svcid:hover .svcicon {
+   background-color: var(--text-color);
+   color: #0C0C0C;
+}
+
+.single_svcid:hover h2 {
+   color: var(--text-color);
+}
+
+.single_svcid:hover p {
+   color: var(--text-color);
+}
+
+/* <---------------Service part end--------- */
+/* <---------------Aboutus part end--------- */
+#About_us {
+   padding: 100px 0;
+   background: #0C0C0C;
+   margin-top: 93px;
+
+}
+
+.about h2 {
+   font-size: 30px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: #64CCC5;
+}
+
+.about h3 {
+   width: 552px;
+   font-size: 64px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: var(--text-color);
+   margin-top: 25px;
+}
+
+.about p {
+   width: 552px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: #F4F4F4;
+   letter-spacing: 1px;
+   margin-top: 25px;
+}
+
+.counter1 {
+   display: flex;
+   gap: 59px;
+}
+
+.counter h4 {
+   width: fit-content;
+   font-size: 45px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: #64CCC5;
+   margin-top: 25px;
+}
+
+.counter p {
+   width: fit-content;
+   font-size: 16px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: #F4F4F4;
+   margin-top: 9px;
+}
+
+.about a {
+   padding: 10px 20px 10px 10px;
+   background: #FFFFFF;
+   border-radius: 23px;
+   font-size: 20px;
+   font-weight: 400;
+   color: var(--oc);
+   font-family: var(--DM);
+   margin-top: 32px;
+}
+
+
+/* <---------------Aboutus part end--------- */
+/* <---------------Process part start--------- */
+.process_row h3 {
+   margin-top: 107px;
+   margin-bottom: 24px;
+}
+
+.process_images {
+   display: flex;
+}
+
+.process_images_all img {
+   width: 82px;
+}
+
+.process_images_all h2 {
+   width: fit-content;
+   font-size: 30px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: var(--oc);
+}
+
+.iteam p {
+   width: 199px;
+   font-size: 16px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--oc);
+   margin-top: 30px;
+}
+
+.process_images_all {
+   display: flex;
+   align-items: center;
+   margin-top: 80px;
+   gap: 10px;
+}
+
+/* <---------------Process part end--------- */
+/* <---------------showcase part end--------- */
+#showcase {
+   margin-top: 129px;
+   margin-bottom: 85px;
+}
+
+.showcaseimage_main img {
+   width: 595px;
+}
+
+.showcase_row {
+   margin-top: 85px;
+   display: flex;
+   justify-content: space-between;
+}
+
+.showcase .showcase_item h2 {
+   font-size: 30px;
+   font-weight: 600;
+   font-family: var(--roboto);
+   color: var(--oc);
+   margin-top: 16px;
+   margin-bottom: 10px;
+}
+
+.showcase .showcase_item p {
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--oc);
+}
+
+.showcase_item2 {
+   margin-top: 93px;
+}
+
+.showcase_image3 a {
+   padding: 10px 20px 10px 10px;
+   background: var(--oc);
+   border-radius: 23px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--roboto);
+   color: #FBFBFB;
+   margin-top: 51px;
+   margin-bottom: 51px;
+}
+
+.showase_button {
+   text-align: right;
+}
+
+.showcaseimage_main {
+   position: relative;
+   overflow: hidden;
+}
+
+.showcaseimage_main:hover .imageOverlay {
+   right: 0;
+}
+
+.showcaseimage_main .imageOverlay {
+   width: 100%;
+   height: 405px;
+   background: #0d010153;
+   border-radius: 20px;
+   position: absolute;
+   right: 100%;
+   bottom: 0%;
+   transition: all linear .8s;
+
+}
+
+/* <---------------showcase part end--------- */
+/* <---------------Jacqueline Miller part end--------- */
+.Jacqueline_row {
+   background-color: #F4F4F4;
+   padding: 45px;
+}
+
+.Jacqueline img {
+   width: 150px;
+}
+
+.Jacqueline_image {
+   text-align: center;
+   margin-bottom: 35px;
+}
+
+.Jacqueline_text h2 {
+   font-size: 25px;
+   font-weight: 700;
+   font-family: var(--roboto);
+   color: var(--oc);
+   text-align: center;
+}
+
+.Jacqueline_text h3 {
+   font-size: 20px;
+   font-weight: 700;
+   font-family: var(--roboto);
+   color: var(--oc);
+   text-align: center;
+   margin-top: 35px;
+}
+
+.Jacqueline_text p {
+   font-size: 16px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: #121212;
+   letter-spacing: 3px;
+   text-align: center;
+   margin-top: 5px;
+}
+
+.Jacqueline_logo1 {
+   width: 80px;
+   height: 80px;
+   background: var(--oc);
+   border-radius: 50%;
+   color: var(--text-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 33px;
+}
+
+.Jacqueline_logo {
+   width: 80px;
+   height: 80px;
+   border: 3px solid var(--oc);
+   background: var(--text-color);
+   border-radius: 50%;
+   color: var(--oc);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 33px;
+}
+
+.Jacqueline_logo_raw {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 11px;
+}
+
+/* <---------------Jacqueline Miller part end--------- */
+
+/* <---------------footer part start--------- */
+
+#footer_end {
+   background-color: #0C0C0C;
+   margin-top: 112px;
+   padding-top: 100px;
+   padding-bottom: 60px;
+}
+.footer_raw{
+   display: flex;
+   justify-content: center;
+   gap: 50px;
+}
+
+.footer_image p {
+   width: 350px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--FF);
+   letter-spacing: 1px;
+   margin-top: 24px;
+}
+
+.pages_text h3 {
+   font-size: 20px;
+   font-weight: 700;
+   font-family: var(--roboto);
+   color: var(--FF);
+   margin-bottom: 24px;
+}
+.hr_line{
+   color: #FBFBFB;
+}
+
+.pages_text ul li a {
+   width: 180px;
+   font-size: 16px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--text-color);
+   letter-spacing: 1px;
+}
+.pages1{
+   padding-left: 0 !important;
+}
+
+.Subscribe_button {
+   width: 433px;
+   height: 70px;
+   background: var(--oc);
+   font-size: 18;
+   font-weight: 400;
+   font-family: var(--DM);
+   position: relative;
+
+}
+
+.Subscribe_button input {
+   width: 100%;
+   height: 100%;
+   border-radius: 20px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: #121212;
+   letter-spacing: 1%;
+   left: 20px;
+}
+
+.Subscribe_button button {
+   width: 119px;
+   font-size: 18px;
+   font-weight: 400;
+   font-family: var(--DM);
+   background-color: #0C0C0C;
+   color: var(--text-color);
+   padding: 12px 15px ;
+   position: absolute;
+   border-radius: 20px;
+   margin-top: 8px;
+   margin-bottom: 10px;
+   right: 9px;
+
+}
+
+.pages_text2{
+   width: 180px;
+   font-size: 16px;
+   font-weight: 400;
+   font-family: var(--DM);
+   color: var(--text-color);
+   letter-spacing: 1px;
+}
+
+.footer_raw_2{
+   display: flex;
+   justify-content: space-between;
+   margin-top: 131px;
+}
+
+/* <---------------footer part end--------- */
+ 
